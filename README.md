@@ -1,8 +1,11 @@
-# Rerankers
+# Retrieval
 
-Experiments in retrieval: RAG, deep semantic search, reranking, generation, RAG, GraphRAG. Uses the Federalist Papers as a test corpus.
+This repo contains experiments in retrieval: 
+- reranking (below)
+- RAG, GraphRAG (future)
+- deep semantic search (future)
 
-## How it works
+## Rerankers - demo
 
 1. **Download** the Federalist Papers from Project Gutenberg, split into one file per essay
 2. **Rerank** all essays against a user query using [BAAI/bge-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3)
